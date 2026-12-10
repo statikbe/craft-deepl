@@ -9,8 +9,7 @@
                     </div>
                 </div>
             {% else %}
-                {% set siteParam = craft.app.request.getParam('site') %}
-                {% set selectedSite = craft.app.sites.getSiteByHandle(siteParam) %}
+                {% set selectedSite = asset.site %}
 
                 {% set otherSites = craft.app.sites.getEditableSites|filter(
                     v => v.id != selectedSite.id

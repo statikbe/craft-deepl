@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## Unreleased
+### Fixed
+- The entry and asset sidebars no longer crash with a `TypeError` (`Sites::getSiteByHandle(null)`) when the edit URL has no `site` query parameter. The selected site now comes from the element being edited.
+
 ## 5.1.3 - 2026-11-10 [CRITICAL]
 ### Security
 - Fixed a missing authorization check in the translation controller actions.
